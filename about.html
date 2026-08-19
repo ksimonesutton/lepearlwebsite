@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About | Le Pearl Boutique Hotel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- AOS -->
+    <link
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+        rel="stylesheet">
+
+    <style>
+
+        /* =====================================================
+           LE PEARL BRAND
+        ===================================================== */
+
+        :root {
+            --navy: #0E1C3D;
+            --gold: #C6A15B;
+            --cream: #F5F0EC;
+            --white: #FFFFFF;
+            --text: #555D6D;
+
+            --heading-font: 'Cormorant Garamond', serif;
+            --body-font: 'Inter', sans-serif;
+
+            --shadow-soft: 0 15px 40px rgba(14, 28, 61, .12);
+            --shadow-heavy: 0 25px 60px rgba(14, 28, 61, .20);
+
+            --transition: .35s ease;
+        }
+
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--body-font);
+            color: var(--navy);
+            background: var(--white);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        section {
+            position: relative;
+            padding: 110px 0;
+        }
+
+        .container {
+            max-width: 1320px;
+        }
+
+
+        /* =====================================================
+           TYPOGRAPHY
+        ===================================================== */
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--heading-font);
+            color: var(--navy);
+            font-weight: 600;
+            line-height: 1.15;
+        }
+
+        h1 {
+            font-size: clamp(3.5rem, 7vw, 6rem);
+        }
+
+        h2 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+        }
+
+        h3 {
+            font-size: 2rem;
+        }
+
+        p {
+            color: var(--text);
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        #navbar {
+            padding: 20px 0;
+            background: transparent;
+            transition: .35s ease;
+            z-index: 1000;
+        }
+
+        #navbar.navbar-scrolled {
+            background: var(--navy);
+            padding: 12px 0;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .18);
+        }
+
+        .navbar-brand {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .brand-name {
+            font-family: var(--heading-font);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 3px;
+        }
+
+        .brand-subtitle {
+            margin-top: 6px;
+            font-size: .55rem;
+            letter-spacing: 3px;
+            color: var(--gold);
+            text-align: center;
+        }
+
+        .nav-link {
+            color: var(--white) !important;
+            font-size: .78rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin: 0 10px;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 2px;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: .35s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--gold) !important;
+        }
+
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        .navbar-toggler {
+            border: 1px solid var(--gold);
+            padding: 8px 10px;
+            border-radius: 0;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+
+        .navbar-toggler-icon {
+            background-image: none !important;
+            width: 24px;
+            height: 18px;
+            position: relative;
+            display: block;
+            border-top: 2px solid var(--gold);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .navbar-toggler-icon::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 7px;
+            width: 24px;
+            height: 2px;
+            background: var(--gold);
+        }
+
+
+        /* =====================================================
+           BUTTONS
+        ===================================================== */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 30px;
+            border-radius: 0;
+            font-size: .82rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: .35s ease;
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            border: 1px solid var(--gold);
+            color: var(--white);
+        }
+
+        .btn-gold:hover {
+            background: var(--navy);
+            border-color: var(--gold);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline-gold {
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+        }
+
+        .btn-outline-gold:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .nav-book {
+            padding: 11px 20px;
+        }
+
+
+        /* =====================================================
+           PAGE HERO
+        ===================================================== */
+
+        .page-hero {
+            min-height: 55vh;
+            padding: 170px 0 100px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: var(--navy);
+        }
+
+        .page-hero-background {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .page-hero-background img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .page-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(0, 0, 0, .32),
+                rgba(0, 0, 0, .16)
+            );
+        }
+
+        .page-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .page-hero .eyebrow {
+            color: var(--gold);
+            font-size: .78rem;
+            font-weight: 600;
+            letter-spacing: 5px;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .page-hero h1 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .page-hero p {
+            color: rgba(255,255,255,.82);
+            max-width: 650px;
+            font-size: 1.05rem;
+        }
+
+
+        /* =====================================================
+           ABOUT INTRO
+        ===================================================== */
+
+        .about-section {
+            background: var(--white);
+        }
+
+        .about-image {
+            position: relative;
+            padding: 20px;
+        }
+
+        .about-image img {
+            height: 600px;
+            object-fit: cover;
+            position: relative;
+            z-index: 2;
+        }
+
+        .image-frame {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 85%;
+            height: 85%;
+            border: 1px solid var(--gold);
+        }
+
+        .section-label {
+            display: block;
+            color: var(--gold);
+            font-size: .75rem;
+            font-weight: 600;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+        }
+
+        .about-content h2 {
+            margin-bottom: 25px;
+        }
+
+        .about-content p {
+            max-width: 600px;
+            margin-bottom: 20px;
+        }
+
+
+        /* =====================================================
+           STORY SECTION
+        ===================================================== */
+
+        .story-section {
+            background: var(--cream);
+        }
+
+        .story-content {
+            max-width: 700px;
+        }
+
+        .story-content h2 {
+            margin-bottom: 25px;
+        }
+
+        .story-content p {
+            margin-bottom: 20px;
+        }
+
+
+        /* =====================================================
+           EXPERIENCE SECTION
+        ===================================================== */
+
+        .experience-section {
+            background: var(--navy);
+        }
+
+        .experience-section h2 {
+            color: var(--white);
+            max-width: 650px;
+        }
+
+        .experience-section p {
+            color: rgba(255,255,255,.78);
+            max-width: 600px;
+            margin: 25px 0;
+        }
+
+        .experience-image {
+            height: 520px;
+            overflow: hidden;
+            border: 1px solid rgba(198,161,91,.5);
+        }
+
+        .experience-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .7s ease;
+        }
+
+        .experience-image:hover img {
+            transform: scale(1.05);
+        }
+
+
+        /* =====================================================
+           VALUES
+        ===================================================== */
+
+        .values-section {
+            background: var(--white);
+        }
+
+        .value-card {
+            height: 100%;
+            padding: 40px 30px;
+            background: var(--white);
+            border: 1px solid rgba(0,0,0,.08);
+            box-shadow: var(--shadow-soft);
+            transition: .35s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .value-number {
+            font-family: var(--heading-font);
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        .value-card h3 {
+            margin: 15px 0;
+        }
+
+
+        /* =====================================================
+           RESERVATION
+        ===================================================== */
+
+        .reservation-section {
+            background: var(--navy);
+            padding: 100px 0;
+            border-top: 1px solid rgba(198,161,91,.3);
+            text-align: center;
+        }
+
+        .reservation-section h2 {
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+
+        .reservation-section p {
+            color: rgba(255,255,255,.75);
+            max-width: 600px;
+            margin: 20px auto 35px;
+        }
+
+        .reservation-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .footer {
+            background: #09142D;
+            padding: 80px 0 25px;
+            color: var(--white);
+        }
+
+        .footer-brand-name {
+            font-family: var(--heading-font);
+            color: var(--gold);
+            font-size: 2.5rem;
+            letter-spacing: 4px;
+        }
+
+        .footer-brand-subtitle {
+            color: var(--white);
+            letter-spacing: 4px;
+            font-size: .55rem;
+        }
+
+        .footer-tagline {
+            color: var(--white);
+            font-size: .75rem;
+            letter-spacing: 3px;
+            margin-top: 20px;
+        }
+
+        .footer h4 {
+            color: var(--gold);
+            font-family: var(--body-font);
+            font-size: .85rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+        }
+
+        .footer-links,
+        .footer-contact {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li,
+        .footer-contact li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a,
+        .footer-contact a,
+        .footer-contact li {
+            color: rgba(255,255,255,.7);
+            font-size: .9rem;
+        }
+
+        .footer-links a:hover,
+        .footer-contact a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,.1);
+            margin-top: 60px;
+            padding-top: 25px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .footer-bottom p {
+            color: rgba(255,255,255,.5);
+            font-size: .8rem;
+        }
+
+        .footer-bottom a {
+            color: rgba(255,255,255,.5);
+        }
+
+        .footer-bottom a:hover {
+            color: var(--gold);
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 991px) {
+
+            #navbar {
+                background: var(--navy);
+                padding: 15px 0;
+            }
+
+            .navbar-collapse {
+                background: var(--navy);
+                padding: 20px 15px;
+                margin-top: 15px;
+                border-top: 1px solid rgba(198,161,91,.35);
+            }
+
+            .navbar-nav {
+                width: 100%;
+            }
+
+            .nav-item {
+                width: 100%;
+            }
+
+            .nav-link {
+                display: block;
+                padding: 12px 5px !important;
+                margin: 0 !important;
+            }
+
+            .nav-book {
+                display: block;
+                width: 100%;
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .page-hero {
+                min-height: 500px;
+                padding: 150px 0 80px;
+            }
+
+            .about-image img {
+                height: 480px;
+            }
+
+            .experience-image {
+                height: 450px;
+            }
+        }
+
+
+        @media (max-width: 767px) {
+
+            section {
+                padding: 75px 0;
+            }
+
+            h1 {
+                font-size: 3.3rem;
+            }
+
+            h2 {
+                font-size: 2.7rem;
+            }
+
+            .page-hero {
+                min-height: 470px;
+                padding: 140px 20px 70px;
+            }
+
+            .page-hero h1 {
+                font-size: 3.3rem;
+            }
+
+            .page-hero p {
+                font-size: .95rem;
+            }
+
+            .about-image {
+                padding: 10px;
+            }
+
+            .about-image img {
+                height: 380px;
+            }
+
+            .experience-image {
+                height: 350px;
+            }
+
+            .reservation-buttons {
+                flex-direction: column;
+            }
+
+            .reservation-buttons .btn {
+                width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+<style>
+/* =========================================================
+   FINAL RESPONSIVE / LUXURY POLISH
+   Tested rules for narrow phones through large desktops.
+========================================================= */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    min-width: 0;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+.container,
+.container-fluid {
+    width: 100%;
+}
+
+.row {
+    --bs-gutter-x: 1.5rem;
+}
+
+.btn {
+    min-height: 48px;
+}
+
+.page-hero,
+.hero-section {
+    overflow: hidden;
+}
+
+.page-hero h1,
+.hero-content h1 {
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        max-height: calc(100vh - 90px);
+        overflow-y: auto;
+    }
+
+    .navbar-nav {
+        width: 100%;
+    }
+
+    section {
+        padding: 80px 0;
+    }
+
+    .page-hero {
+        min-height: 460px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    section {
+        padding: 70px 0;
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    h1 {
+        font-size: clamp(2.7rem, 13vw, 4rem);
+    }
+
+    h2 {
+        font-size: clamp(2.25rem, 10vw, 3.5rem);
+    }
+
+    h3 {
+        font-size: 1.75rem;
+    }
+
+    .page-hero {
+        min-height: 430px;
+        padding: 125px 20px 70px;
+    }
+
+    .page-hero h1 {
+        font-size: clamp(2.8rem, 13vw, 4rem);
+        line-height: 1;
+    }
+
+    .hero-content {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.8rem, 13vw, 4.5rem);
+        line-height: 1;
+    }
+
+    .hero-buttons,
+    .reservation-buttons {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn,
+    .reservation-buttons .btn,
+    .reservation-buttons a {
+        width: 100%;
+    }
+
+    .contact-item {
+        gap: 14px;
+    }
+
+    .contact-form {
+        padding: 25px 18px !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr !important;
+        grid-auto-rows: 280px !important;
+    }
+
+    .gallery-item,
+    .gallery-item.large,
+    .gallery-item.wide {
+        grid-column: auto !important;
+        grid-row: auto !important;
+    }
+
+    .map-container {
+        height: 330px !important;
+    }
+
+    .footer {
+        padding-top: 60px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .brand-name {
+        font-size: 1.55rem;
+        letter-spacing: 2px;
+    }
+
+    .brand-subtitle {
+        font-size: .48rem;
+        letter-spacing: 2px;
+    }
+
+    .navbar {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .page-hero {
+        min-height: 400px;
+        padding-top: 115px;
+    }
+
+    .page-hero p,
+    .hero-description {
+        font-size: .92rem;
+    }
+
+    .section-label,
+    .eyebrow {
+        letter-spacing: 3px;
+    }
+
+    .contact-item {
+        align-items: flex-start;
+    }
+
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .map-container {
+        height: 300px !important;
+    }
+}
+</style>
+<style>
+/* Floating WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 9998;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 54px;
+    height: 54px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: #1F8F4D;
+    color: #fff !important;
+    font: 600 .78rem/1 var(--body-font);
+    letter-spacing: .8px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.18);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.whatsapp-float:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 35px rgba(0,0,0,.24);
+}
+@media (max-width: 575.98px) {
+    .whatsapp-float {
+        right: 14px;
+        bottom: 14px;
+        width: 52px;
+        min-width: 52px;
+        padding: 0;
+        font-size: 0;
+    }
+    .whatsapp-float::before {
+        content: "WA";
+        font-size: .72rem;
+        letter-spacing: 0;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+
+            <div class="brand-name">
+                LE PEARL
+            </div>
+
+            <div class="brand-subtitle">
+                BOUTIQUE HOTEL
+            </div>
+
+        </a>
+
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <!-- MENU -->
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        HOME
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="about.html">
+                        ABOUT
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="accommodation.html">
+                        ACCOMMODATION
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="facilities.html">
+                        FACILITIES
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">
+                        GALLERY
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        CONTACT
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-3">
+
+                    <a
+                        class="btn btn-gold nav-book"
+                        href="contact.html">
+
+                        MAKE A RESERVATION
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+     PAGE HERO
+===================================================== -->
+
+<section class="page-hero">
+
+    <div class="page-hero-background">
+
+        <img
+            src="images/about/hero.jpg"
+            alt="Le Pearl Boutique Hotel courtyard at sunset">
+
+        <div class="page-hero-overlay"></div>
+
+    </div>
+
+
+    <div class="container">
+
+        <div class="page-hero-content">
+
+            <span class="eyebrow">
+                ABOUT LE PEARL
+            </span>
+
+            <h1>
+                Where Elegance<br>
+                Meets Comfort
+            </h1>
+
+            <p>
+                Discover a welcoming boutique hotel experience
+                designed around comfort, elegance and genuine
+                hospitality in the heart of Mthatha.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     ABOUT INTRODUCTION
+===================================================== -->
+
+<section class="about-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6" data-aos="fade-right">
+
+                <div class="about-image">
+
+                    <img
+                        src="images/about/image-1.jpg"
+                        alt="Le Pearl Boutique Hotel exterior signage and garden">
+
+                    <div class="image-frame"></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-6" data-aos="fade-left">
+
+                <div class="about-content">
+
+                    <span class="section-label">
+                        WELCOME TO LE PEARL
+                    </span>
+
+                    <h2>
+                        A Boutique Experience
+                        Designed Around You
+                    </h2>
+
+                    <p>
+                        Le Pearl Boutique Hotel offers a refined
+                        and comfortable stay in Mthatha, combining
+                        elegant surroundings with warm hospitality.
+                    </p>
+
+                    <p>
+                        Whether you are travelling for business,
+                        leisure or simply looking for a peaceful
+                        escape, our hotel provides a welcoming
+                        environment where comfort meets elegance.
+                    </p>
+
+                    <p>
+                        Every aspect of the Le Pearl experience is
+                        designed to provide guests with a place
+                        where they can relax, recharge and feel
+                        completely at home.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     OUR STORY
+===================================================== -->
+
+<section class="story-section">
+
+    <div class="container">
+
+        <div
+            class="row justify-content-center text-center"
+            data-aos="fade-up">
+
+            <div class="col-lg-8">
+
+                <span class="section-label">
+                    OUR STORY
+                </span>
+
+                <h2>
+                    A Place to Feel at Home
+                </h2>
+
+                <div class="story-content mx-auto">
+
+                    <p>
+                        Le Pearl Boutique Hotel was created to
+                        provide guests with a comfortable and
+                        welcoming place to stay while visiting
+                        Mthatha.
+                    </p>
+
+                    <p>
+                        Our approach combines the character of
+                        boutique hospitality with the comfort
+                        expected from a modern hotel.
+                    </p>
+
+                    <p>
+                        From restful accommodation to our
+                        welcoming surroundings, we aim to make
+                        every stay relaxed, memorable and
+                        enjoyable.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     LE PEARL EXPERIENCE
+===================================================== -->
+
+<section class="experience-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div
+                class="col-lg-6"
+                data-aos="fade-right">
+
+                <span class="section-label">
+                    THE LE PEARL EXPERIENCE
+                </span>
+
+                <h2>
+                    Stay Somewhere
+                    Truly Special
+                </h2>
+
+                <p>
+                    From the moment you arrive, Le Pearl
+                    Boutique Hotel is designed to give you
+                    an experience that feels elegant,
+                    comfortable and welcoming.
+                </p>
+
+                <a
+                    href="facilities.html"
+                    class="btn btn-gold">
+
+                    EXPLORE OUR FACILITIES
+
+                </a>
+
+            </div>
+
+
+            <div
+                class="col-lg-6"
+                data-aos="fade-left">
+
+                <div class="experience-image">
+
+                    <img
+                        src="images/about/image-3.jpg"
+                        alt="Le Pearl Boutique Hotel reception">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     OUR VALUES
+===================================================== -->
+
+<section class="values-section">
+
+    <div class="container">
+
+        <div
+            class="text-center mb-5"
+            data-aos="fade-up">
+
+            <span class="section-label">
+                WHAT WE VALUE
+            </span>
+
+            <h2>
+                The Le Pearl Difference
+            </h2>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <div
+                class="col-md-4"
+                data-aos="fade-up">
+
+                <div class="value-card">
+
+                    <span class="value-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Comfort
+                    </h3>
+
+                    <p>
+                        Creating spaces where our guests can
+                        relax, rest and feel completely at ease.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="col-md-4"
+                data-aos="fade-up"
+                data-aos-delay="100">
+
+                <div class="value-card">
+
+                    <span class="value-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Hospitality
+                    </h3>
+
+                    <p>
+                        Providing a warm and welcoming
+                        experience from arrival to departure.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="col-md-4"
+                data-aos="fade-up"
+                data-aos-delay="200">
+
+                <div class="value-card">
+
+                    <span class="value-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Elegance
+                    </h3>
+
+                    <p>
+                        Bringing together thoughtful details,
+                        refined surroundings and a memorable
+                        atmosphere.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     RESERVATION CTA
+===================================================== -->
+
+<section class="reservation-section">
+
+    <div class="container">
+
+        <span class="section-label">
+            RESERVATIONS
+        </span>
+
+        <h2>
+            Your Stay Awaits
+        </h2>
+
+        <p>
+            Ready to experience Le Pearl Boutique Hotel?
+            Contact us today or make your reservation.
+        </p>
+
+
+        <div class="reservation-buttons">
+
+            <a
+                href="tel:0475313563"
+                class="btn btn-gold">
+
+                CALL 047 531 3563
+
+            </a>
+
+            <a href="https://wa.me/27713337776?text=Hello%20Le%20Pearl%20Boutique%20Hotel%2C%20I%20would%20like%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener" class="btn-outline-gold">
+                WHATSAPP US
+            </a>
+
+            <a
+                href="contact.html#reservation-form"
+                target="_blank"
+                class="btn btn-outline-gold">
+
+                MAKE A RESERVATION
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-5">
+
+                <div class="footer-brand-name">
+                    LE PEARL
+                </div>
+
+                <div class="footer-brand-subtitle">
+                    BOUTIQUE HOTEL
+                </div>
+
+                <div class="footer-tagline">
+                    WHERE ELEGANCE MEETS COMFORT
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3">
+
+                <h4>
+                    QUICK LINKS
+                </h4>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="accommodation.html">
+                            Accommodation
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="facilities.html">
+                            Facilities
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="gallery.html">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-4">
+
+                <h4>
+                    CONTACT
+                </h4>
+
+                <ul class="footer-contact">
+
+                    <li>
+                        25 Cumberland Street<br>
+                        Mthatha 5100<br>
+                        South Africa
+                    </li>
+
+                    <li>
+                        <a href="tel:0475313563">
+                            047 531 3563
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="tel:0713337776">
+                            071 333 7776
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:info@lepearlhotel.co.za">
+                            info@lepearlhotel.co.za
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:info@lepearlhotel.co.za">
+                            info@lepearlhotel.co.za
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Le Pearl Boutique Hotel.
+                All rights reserved.
+            </p>
+
+            <p>
+
+                <a
+                    href="contact.html#reservation-form"
+                    target="_blank">
+
+                    Reservations Website
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<script
+    src="https://unpkg.com/aos@2.3.4/dist/aos.js">
+</script>
+
+<script>
+
+    /* AOS */
+
+    AOS.init({
+        duration: 900,
+        once: true,
+        easing: "ease-out-cubic",
+        offset: 100
+    });
+
+
+    /* NAVBAR SCROLL */
+
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", function () {
+
+        if (window.scrollY > 40) {
+
+            navbar.classList.add("navbar-scrolled");
+
+        } else {
+
+            navbar.classList.remove("navbar-scrolled");
+
+        }
+
+    });
+
+
+    /* CLOSE MOBILE MENU AFTER CLICK */
+
+    document.querySelectorAll(".nav-link").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            const menu = document.getElementById("mainNavbar");
+
+            if (
+                menu &&
+                menu.classList.contains("show")
+            ) {
+
+                const collapse =
+                    bootstrap.Collapse.getOrCreateInstance(menu);
+
+                collapse.hide();
+
+            }
+
+        });
+
+    });
+
+</script>
+
+
+<a class="whatsapp-float" href="https://wa.me/27713337776?text=Hello%20Le%20Pearl%20Boutique%20Hotel%2C%20I%20would%20like%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Le Pearl Boutique Hotel on WhatsApp">WHATSAPP</a>
+
+<a class="whatsapp-callout" href="https://wa.me/27713337776" target="_blank" rel="noopener" aria-label="Chat with Le Pearl Boutique Hotel on WhatsApp">
+  <span class="whatsapp-icon" aria-hidden="true">◉</span>
+  <span>WhatsApp Us</span>
+</a>
+
+</body>
+</html>

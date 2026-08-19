@@ -1,0 +1,60 @@
+LE PEARL BOUTIQUE HOTEL — CURATED IMAGE PLACEMENT
+==================================================
+
+This website package already contains the selected hotel photography in the correct folders.
+You do not need to rename or move anything before previewing the site.
+
+HOME
+----
+images/home/image-1.jpg  = Main hero: courtyard exterior
+images/home/image-2.jpg  = Hotel facade with new navy outline logo
+images/home/image-3.jpg  = Guest bedroom
+images/home/image-4.jpg  = Private bathroom / shower
+images/home/image-5.jpg  = Room interior with ensuite
+images/home/image-6.jpg  = Reception desk
+images/home/image-7.jpg  = Executive boardroom
+images/home/image-8.jpg  = Dining room
+images/home/image-9.jpg  = Conference Hall entrance with new navy logo
+
+ABOUT
+-----
+images/about/hero.jpg     = Courtyard at sunset
+images/about/image-1.jpg  = Branded hotel facade and garden
+images/about/image-3.jpg  = Reception / arrival experience
+
+ACCOMMODATION
+-------------
+images/accommodation/hero.jpg    = Bedroom hero
+images/accommodation/image-1.jpg = Room with TV and ensuite entrance
+images/accommodation/image-2.jpg = Bathroom and glass shower
+images/accommodation/image-3.jpg = Room / bathroom detail
+
+FACILITIES
+----------
+images/facilities/hero.jpg            = Dining / hospitality hero
+images/facilities/image-1.jpg         = Conference centre setup
+images/facilities/image-2.jpg         = Bedroom
+images/facilities/image-3.jpg         = Courtyard / exterior
+images/facilities/image-4.jpg         = Mthatha city view
+images/facilities/image-5.jpg         = Reception
+images/facilities/image-6.jpg         = Dining area
+images/facilities/experience.jpg      = Sunset courtyard
+images/facilities/boardroom.jpg       = Executive boardroom
+images/facilities/conference-door.jpg = Conference Hall entrance / logo detail
+
+CONTACT
+-------
+images/contact/image-1.jpg = Reception desk hero
+
+GALLERY
+-------
+images/gallery-hero.jpg = Exterior courtyard hero
+images/gallery/image-1.jpg through image-15.jpg = curated hotel gallery
+
+The gallery code still supports up to 100 numbered photos. Add future photos as:
+images/gallery/image-16.jpg, image-17.jpg, etc.
+
+QUALITY
+-------
+The supplied images in this package are high-quality website JPEGs. They were resized/encoded
+for web use without changing the scene or redesigning the property.

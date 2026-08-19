@@ -1,0 +1,24 @@
+LE PEARL BOUTIQUE HOTEL - FINAL WEBSITE CHECK
+
+PAGE LINKS
+Home: index.html
+About: about.html
+Accommodation: accommodation.html
+Facilities: facilities.html
+Gallery: gallery.html
+Contact: contact.html
+Boardroom: facilities.html#boardroom
+
+WHATSAPP
+The floating WhatsApp button uses: +27 71 333 7776
+If this is not the hotel's correct WhatsApp number, replace 27713337776 in the HTML.
+
+BOOKING EMAIL
+info@lepearlhotel.co.za
+
+BUTTONS
+Buttons now have a filled navy style and a champagne-gold highlighted/hover state.
+
+IMAGES
+Home images: image-1.jpg, image-2.jpg, etc.
+Gallery images: image-1.jpg, image-2.jpg, etc., in the gallery folder.
